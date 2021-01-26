@@ -2,6 +2,7 @@
 * [[Roadmap]]
 * [[Iteration Plans]]
 * [[Development Process]]
+* [[Home]]
 
 **Contributing**
 * [[How to Contribute]]
